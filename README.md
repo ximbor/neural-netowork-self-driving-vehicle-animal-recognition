@@ -1,1 +1,1 @@
-# neural-netowork-self-driving-vehicle-animal-recognition
+# CNN trainging with Cifar 10
